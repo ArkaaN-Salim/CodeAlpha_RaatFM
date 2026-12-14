@@ -1,4 +1,4 @@
-# RAAT FM — CodeAlpha Task 4
+# RAAT FM — CodeAlpha internship Project
 
 A cinematic, responsive JavaScript music player inspired by the atmosphere of late-night radio. Built for the CodeAlpha Frontend Development internship.
 
